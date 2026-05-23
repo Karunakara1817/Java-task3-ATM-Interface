@@ -1,0 +1,7 @@
+class ATM {
+    private BankAccount account;
+
+    ATM(BankAccount account) {
+        this.account = account;
+    }
+}
